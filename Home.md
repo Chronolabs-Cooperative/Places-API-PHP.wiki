@@ -1,10 +1,4 @@
-Welcome to the GeoSpatial + Locational Places Services API in PHP wiki!
-
-Welcomes to Places API wikipage, this is to outline a couple of constraints, places an api which also utilises other api's like social networks as well as Google places for more places and definitions.
-
-#The Places-API-PHP wiki
-
-Welcome to the GeoSpatial + Locational Places Services API in PHP wiki!
+## Welcome to the GeoSpatial + Locational Places Services API in PHP wiki!
 
 Welcomes to Places API wikipage, this is to outline a couple of constraints, places an api which also utilises other api's like social networks as well as Google places for more places and definitions.
 
